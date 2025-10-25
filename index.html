@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teka-teki Wi-Fi Rahasia</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0d1b2a, #1b263b, #415a77);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2em;
+      color: #ffd60a;
+    }
+    .riddle {
+      margin-top: 20px;
+      font-size: 1.1em;
+      width: 80%;
+      max-width: 600px;
+    }
+    .hint {
+      margin-top: 30px;
+      color: #ffc300;
+      font-style: italic;
+      display: none;
+    }
+    button {
+      margin-top: 30px;
+      padding: 10px 20px;
+      background: #ffc300;
+      color: #001d3d;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ffd60a;
+    }
+  </style>
+</head>
+<body>
+  <h1>Teka-teki Rahasia Sandi Wi-Fi  ⚡ by Skye</h1>
+  <p class="riddle">
+    Aku terdiri dari dua kata.<br>
+    Kata pertama sering diucap orang Jawa untuk 'hanya'.<br>
+    Kata kedua berarti sesuatu yang 'tak lama bertahan'.<br>
+    Gabungkan keduanya — itulah sandi yang kamu cari.
+  </p>
+  <button onclick="showHint()">Butuh Petunjuk?</button>
+  <p class="hint" id="hint">Kata pertama 4 huruf, untuk kata selanjutnya aja sendiri😏. wkwkwkwkw ngga-ngga bercanda.... <b>kalo dah nemu kata pertama (harus dinyatakan benar oleh saya dan cuma boleh 2 kali percobaan) silahkan hubungi wa saya hehe</b> </p>
+
+  <script>
+    function showHint() {
+      document.getElementById('hint').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
